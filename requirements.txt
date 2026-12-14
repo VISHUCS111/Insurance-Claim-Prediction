@@ -1,0 +1,17 @@
+# Core data analysis
+numpy
+pandas
+matplotlib
+seaborn
+
+# Machine learning and preprocessing
+scikit-learn==1.9.1
+imbalanced-learn
+xgboost==3.4.1
+lightgbm==4.7.0
+catboost==1.2.10
+joblib
+
+# Notebook environment
+jupyter
+ipykernel
